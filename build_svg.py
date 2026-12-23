@@ -1,10 +1,11 @@
-# build_svg.py
-# Reference build script matching generate_profile_banners.py
+"""Build script for profile SVG assets (delegates to generate_profile_evolution.py)."""
+
+from pathlib import Path
 import subprocess
 import sys
 
+
 if __name__ == "__main__":
-    result = subprocess.run([sys.executable, "generate_profile_banners.py"], capture_output=True, text=True)
-    print(result.stdout)
-    if result.stderr:
-        print(result.stderr, file=sys.stderr)
+    script = Path(__file__).resolve().parent / "generate_profile_evolution.py"
+    result = subprocess.run([sys.executable, str(script)], check=False)
+    sys.exit(result.returncode)

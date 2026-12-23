@@ -55,7 +55,7 @@ My engineering journey centers around turning complex ideas into clean, function
 
 - **2024 · Foundations:** Core algorithms, data structures, and foundational systems programming; understanding OS memory allocation and basic computing architecture.
 - **2025 · Applied ML & Systems:** Developing real-time computer vision engines (OpenCV, CNNs), hardware telemetry daemons (`smart-system-monitor`), and interactive paging algorithms (`Virtual-Memory-Simulator`).
-- **2026 · Full-Stack & AI Tooling:** Building intelligent applications, inbox intelligence (`MailMind`), cryptographic image carriers (`Steganography-`), and developer productivity systems.
+- **2026 · Full-Stack & AI Tooling:** Building intelligent applications, inbox intelligence (`MailMind`), and developer productivity systems.
 
 ---
 
@@ -86,7 +86,7 @@ Active flagship engineering projects undergoing active architecture and feature 
 
 - **Why It Exists:** Real-time facial analytics often suffer from jitter, slow frame processing, and excessive runtime overhead on consumer hardware.
 - **How It Works:** Built on OpenCV and multi-task CNN architectures for simultaneous facial bounding, landmark extraction, age inference, and emotional expression classification.
-- **Engineering Status:** Optimized frame-skipping and inference batching to sustain smooth 30+ FPS edge video analysis.
+- **Engineering Status:** Tuning frame-skipping and inference batching to improve real-time responsiveness on consumer edge hardware.
 
 <br/>
 
@@ -144,25 +144,11 @@ Lightweight cross-platform telemetry daemon and Telegram notification bot for CP
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Babul-Kumar/Steganography-">
-  <img src="assets/cards/card-steganography.svg" alt="04 Steganography- Card" width="100%" />
-</a>
-
-**04 / Steganography-**  
-Cryptographic Least Significant Bit (LSB) carrier tool encoding encrypted payloads inside lossless image canvas pixels.  
-`Stack: TypeScript • Canvas API • Cryptography • Security`  
-🔗 **[View Repository](https://github.com/Babul-Kumar/Steganography-)**
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
 <a href="https://github.com/Babul-Kumar/Virtual-Memory-Simulator">
-  <img src="assets/cards/card-virtualmemory.svg" alt="05 Virtual-Memory-Simulator Card" width="100%" />
+  <img src="assets/cards/card-virtualmemory.svg" alt="04 Virtual-Memory-Simulator Card" width="100%" />
 </a>
 
-**05 / Virtual-Memory-Simulator**  
+**04 / Virtual-Memory-Simulator**  
 Interactive operating systems memory manager implementing FIFO, LRU, and Optimal paging replacement algorithms.  
 `Stack: JavaScript • OS Architecture • Paging Algorithms`  
 🔗 **[View Repository](https://github.com/Babul-Kumar/Virtual-Memory-Simulator)**
@@ -185,9 +171,9 @@ Real-time perceptual intelligence and background daemon telemetry architecture:
 PIPELINE INVARIANTS:
 01 // RAW INPUT STREAM         Ingest video frames or system OS counters with zero blocking I/O.
 02 // NORMALIZATION            Standardize color matrices, crop regions of interest, and parse raw bytes.
-03 // INFERENCE ENGINE         Execute neural network forward-pass or diagnostic thresholding at edge speeds.
+03 // INFERENCE ENGINE         Execute neural network forward-pass or diagnostic thresholding on edge hardware.
 04 // EVENT DISPATCHER         Filter transient noise; route verified anomalies and state events to consumers.
-05 // CLIENT HUD & TELEMETRY   Render live diagnostics or alert notification daemons with sub-50ms latency.
+05 // CLIENT HUD & TELEMETRY   Render live diagnostics or alert notification daemons with low-overhead updates.
 ```
 
 ---
@@ -211,7 +197,7 @@ Grounded in practical, day-to-day engineering usage:
 
 [SYSTEMS & INFRASTRUCTURE]
  Git & GitHub Actions        Linux (Ubuntu / Debian)    psutil Telemetry           VS Code / Windows
- Process Daemons             Memory Paging Simulation   Least Significant Bit      Automation Scripts
+ Process Daemons             Memory Paging Simulation   Automation Scripts         CI/CD Workflows
 ```
 
 <div align="center">
@@ -239,7 +225,7 @@ WORKSPACE & HARDWARE:
 ### 08 // GITHUB TELEMETRY & ACTIVITY FEED
 
 <div align="center">
-  <img src="./assets/github-telemetry.svg" alt="GitHub Telemetry & Activity: 27 Repositories, 248+ Contributions" width="100%" />
+  <img src="./assets/github-telemetry.svg" alt="GitHub Telemetry & Activity: 26 Repositories, 248 Contributions" width="100%" />
 </div>
 
 ---

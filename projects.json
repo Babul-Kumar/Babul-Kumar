@@ -40,7 +40,7 @@
     "name": "smart-system-monitor",
     "title": "smart-system-monitor",
     "category": "03 // TELEMETRY & DAEMONS",
-    "tagline": "Cross-Platform Hardware Diagnostics & Daemon Bot",
+    "tagline": "Hardware Diagnostics & Telegram Daemon Bot",
     "description": "Lightweight cross-platform telemetry daemon and Telegram notification bot for CPU, RAM, and hardware diagnostics.",
     "stack": [
       "Python",
@@ -55,28 +55,10 @@
   },
   {
     "id": "04",
-    "name": "Steganography-",
-    "title": "Steganography-",
-    "category": "04 // CRYPTOGRAPHY & SECURITY",
-    "tagline": "Cryptographic Least Significant Bit (LSB) Carrier Tool",
-    "description": "Cryptographic Least Significant Bit (LSB) carrier tool encoding encrypted payloads inside lossless image canvas pixels.",
-    "stack": [
-      "TypeScript",
-      "Canvas API",
-      "Cryptography",
-      "Security"
-    ],
-    "technologies_str": "TYPESCRIPT • CANVAS PIXELS • LSB ENCRYPTION",
-    "repo_url": "https://github.com/Babul-Kumar/Steganography-",
-    "card_svg": "assets/cards/card-steganography.svg",
-    "fork": false
-  },
-  {
-    "id": "05",
     "name": "Virtual-Memory-Simulator",
     "title": "Virtual-Memory-Simulator",
-    "category": "05 // OPERATING SYSTEMS",
-    "tagline": "FIFO, LRU, & Optimal OS Paging Replacement Engine",
+    "category": "04 // OPERATING SYSTEMS",
+    "tagline": "FIFO, LRU & Optimal OS Paging Engine",
     "description": "Interactive operating systems memory manager implementing FIFO, LRU, and Optimal paging replacement algorithms.",
     "stack": [
       "JavaScript",
